@@ -16,7 +16,7 @@ async def main():
 
             # UPDATED: Test Twelve Data history with full dump
             print("\n🧪 Testing 'fetch_twelve_data_history' tool...")
-            history = await client.call_tool("fetch_twelve_data_history", {"symbol": "AAPL", "months": 1})
+            history = await client.call_tool("fetch_twelve_data_history", {"symbol": "AAPL", "months": "6"})
             print(f"Full History Response: {history.data}")  # Dump everything
             if isinstance(history.data, dict):
                 status = history.data.get('status', {})
